@@ -1,0 +1,10 @@
+# Inputs of this repo's knowledge graph (layer 04): what `graph.sh sync` ingests.
+# One glob per line, relative to the repo root; `!glob` excludes; `#` comments.
+# `decisions` = the decisions tagged `accepted` in .root-decision-memory/memory.json.
+# Only docs are read (.md .markdown .txt .rst .adoc), never code, never .reg* or .sub-repo/.
+# Every input costs LLM calls on sync: check the plan with `graph.sh sync --dry-run`.
+# Never `.refs/**`: one line per .refs/ subfolder (see the repo-knowledge-graph skill).
+decisions
+# README.md                (title only: enable once it explains something)
+# .refs/<subfolder>/**/*.md   (one line per subfolder, once it exists)
+# docs/**/*.md
