@@ -1,0 +1,7 @@
+{
+  "exclude": [
+    ".sub-repo/**",
+    "**/.reg/**",
+    "**/.reg-tmp-ref/**"
+  ]
+}
