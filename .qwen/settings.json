@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "codegraph": {
+      "command": "codegraph",
+      "args": [
+        "serve",
+        "--mcp"
+      ]
+    },
+    "decision-memory": {
+      "command": "decision-memory",
+      "args": [
+        "mcp"
+      ]
+    },
+    "knowledge-graph": {
+      "command": "knowledge-graph",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}
