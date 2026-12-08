@@ -10,7 +10,7 @@
 | Discovery config | `formula.toml` (feature globs, step modules, roles), once the repo has features |
 | Script | `.root-bdd-graph/graph.sh` |
 
-Layer 03 of `.refs/.context-graphs/` in Aedilis-Project: features → scenarios → steps →
+Layer 03 of `.refs/.graph-stacks/.context-graphs/` in Aedilis-Project: features → scenarios → steps →
 step definitions → code, with DDD / Clean Architecture roles and run results.
 Code structure is CodeGraph's (`.root-code-graph/graph.md`); this graph says **what the
 specs require and what covers what**. Status: planned (`bddgraph` not built yet).

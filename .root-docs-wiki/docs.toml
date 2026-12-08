@@ -1,5 +1,5 @@
 # Docs Wiki (layer 05) config for palus-refs — role: component. The only hand-written config.
-# Defaults (sections, audiences, editions) are in .refs/.context-graphs/.spec/05-docs-wiki.md §3:
+# Defaults (sections, audiences, editions) are in .refs/.graph-stacks/.context-graphs/.spec/05-docs-wiki.md §3:
 # list a section here only to change it. Nothing is public unless a section or page says so.
 
 [site]

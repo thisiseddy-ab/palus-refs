@@ -9,7 +9,7 @@
 | Source of truth | `.root-decision-memory/memory.json` (committed) |
 | Script | `.root-decision-memory/memory.sh` |
 
-Layer 02 of `.refs/.context-graphs/` in Aedilis-Project. A memory lives in the
+Layer 02 of `.refs/.graph-stacks/.context-graphs/` in Aedilis-Project. A memory lives in the
 **smallest** store that covers every repo it is about.
 
 ## Load, save, check

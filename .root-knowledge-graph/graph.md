@@ -10,7 +10,7 @@
 | Committed extraction | `.root-knowledge-graph/graph.json` (rebuilds the store with no LLM) |
 | Script | `.root-knowledge-graph/graph.sh` |
 
-Layer 04 of `.refs/.context-graphs/` in Aedilis-Project. An input lives in the store of
+Layer 04 of `.refs/.graph-stacks/.context-graphs/` in Aedilis-Project. An input lives in the store of
 the repo that holds it. Code is never ingested (→ CodeGraph), decisions are owned by
 Decision Memory (→ `.root-decision-memory/memory.md`); this store says how ideas connect.
 

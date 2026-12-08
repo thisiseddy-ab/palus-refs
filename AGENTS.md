@@ -11,7 +11,7 @@
 | 05 Docs wiki | — | planned: the `docs-wiki` helper isn't written, so there is no MCP server; `docs.sh` only says so |
 
 MCP files: `.mcp.json` (Claude Code), `opencode.json`, `.gemini/settings.json`, `.qwen/settings.json`,
-`.codex/config.toml` (+ `.codex/hooks.json`). Spec: `.refs/.context-graphs/.spec/06-agent-wiring.md`
+`.codex/config.toml` (+ `.codex/hooks.json`). Spec: `.refs/.graph-stacks/.context-graphs/.spec/06-agent-wiring.md`
 in Aedilis-Project.
 
 ## Code graphs

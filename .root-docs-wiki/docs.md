@@ -10,7 +10,7 @@
 | Local | `.docs-wiki/` (API output, feature pages, staged sites, HTML per edition, `graph.rl`; derived, ignores itself) |
 | Script | `.root-docs-wiki/docs.sh` |
 
-Layer 05 of `.refs/.context-graphs/` in Aedilis-Project: **which page explains this, and where do I
+Layer 05 of `.refs/.graph-stacks/.context-graphs/` in Aedilis-Project: **which page explains this, and where do I
 start?** Hand-written docs, the wiki and the generated pages (API, one page per `.feature` file)
 render into one Sphinx site per edition; a docs graph says which section to read.
 Code is CodeGraph's (`.root-code-graph/graph.md`), decisions are 02's, behaviour is 03's,
