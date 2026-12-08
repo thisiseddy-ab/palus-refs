@@ -1,0 +1,18 @@
+# Codex: MCP servers for the context layers that work today (spec 06 §2).
+# Codex reads this file only in a trusted project. 03 (bdd-graph) and 05 (docs-wiki) are
+# added when their tools exist (spec 06 §7).
+
+[mcp_servers.codegraph]
+command = "codegraph"
+args = ["serve", "--mcp"]
+startup_timeout_sec = 60
+
+[mcp_servers.decision-memory]
+command = "decision-memory"
+args = ["mcp"]
+startup_timeout_sec = 60
+
+[mcp_servers.knowledge-graph]
+command = "knowledge-graph"
+args = ["mcp"]
+startup_timeout_sec = 60
